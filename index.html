@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<div class="main">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Task Manager</h2>
+    <ul>
+      <li onclick="setView('all')">Dashboard</li>
+      <li onclick="setView('completed')">Completed</li>
+      <li onclick="setView('pending')">Pending</li>
+    </ul>
+  </div>
+
+  <!-- Content -->
+  <div class="content">
+
+    <!-- ✅ HEADER WITH DARK MODE -->
+    <div style="display:flex; justify-content: space-between; align-items:center;">
+      <h1>Add New Task</h1>
+      <button onclick="toggleDarkMode()">🌙</button>
+    </div>
+
+    <!-- ✅ TOAST -->
+    <div id="toast"></div>
+
+    <!-- INPUTS -->
+    <input type="text" id="title" placeholder="Task Title" />
+    <textarea id="desc" placeholder="Task Description"></textarea>
+
+    <div class="row">
+      <input type="date" id="startDate" />
+      <input type="date" id="endDate" />
+    </div>
+
+    <div class="row">
+      <select id="status">
+        <option value="pending">Pending</option>
+        <option value="completed">Completed</option>
+      </select>
+
+      <select id="priority">
+        <option value="P0">P0</option>
+        <option value="P1">P1</option>
+      </select>
+    </div>
+
+    <!-- ADD BUTTON -->
+    <button type="button" onclick="addTask()">Add Task</button>
+
+    <!-- SEARCH -->
+    <input 
+      type="text" 
+      id="search" 
+      placeholder="Search..." 
+      oninput="searchTask()" 
+    />
+
+    <!-- ✅ TASK COUNTER -->
+    <p id="taskCount"></p>
+
+    <!-- TASK LIST -->
+    <ul id="taskList"></ul>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

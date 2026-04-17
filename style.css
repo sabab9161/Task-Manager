@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(45deg, #4e54c8, #8f94fb);
+}
+
+.main {
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #5a67d8;
+  color: black;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  background: white;
+  padding: 30px;
+  border-radius: 20px 0 0 20px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #5a67d8;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #eee;
+  margin: 10px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.completed {
+  text-decoration: line-through;
+}
+#toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+#toast.show {
+  opacity: 1;
+}
+body.dark {
+  background: #1e1e2f;
+  color: white;
+}
+
+body.dark .content {
+  background: #2c2c3e;
+}
+
+body.dark .sidebar {
+  background: #1a1a2e;
+}
+
+body.dark input,
+body.dark textarea,
+body.dark select {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+body.dark li {
+  background: #3a3a4f;
+}
+
+body.dark button {
+  background: #444;
+  color: white;
+}
